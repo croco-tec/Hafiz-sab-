@@ -1,12 +1,12 @@
 import { useState } from "react";
 
 const reasons = [
-  { emoji: "😊", text: "You make everyone around you smile effortlessly" },
-  { emoji: "🌿", text: "Your passion for nutrition changes lives every day" },
-  { emoji: "✨", text: "Thank you for coming into this world and making it better" },
-  { emoji: "☕", text: "Even small moments feel special because of you" },
-  { emoji: "🌸", text: "Your kindness speaks louder than words ever could" },
-  { emoji: "💫", text: "The way you care for others is truly remarkable" },
+  { emoji: "❤️", text: "You make everyone around you smile effortlessly" },
+  { emoji: "❤️", text: "You make my life feel complete" },
+  { emoji: "❤️", text: "Thank you for coming into this world and making it better" },
+  { emoji: "❤️", text: "Even small moments feel special because of you" },
+  { emoji: "❤️", text: "Your kindness speaks louder than words ever could" },
+  { emoji: "❤️", text: "The way you care for others is truly remarkable" },
 ];
 
 const LoveReasons = () => {

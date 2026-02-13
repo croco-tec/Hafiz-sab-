@@ -12,10 +12,10 @@ const Index = () => {
       <header className="relative z-10 flex flex-col items-center justify-center min-h-[80vh] px-4 text-center">
         <p className="text-6xl md:text-8xl mb-6 animate-pulse-love">💗</p>
         <h1 className="text-4xl md:text-7xl font-romantic italic text-primary mb-4 animate-fade-up">
-          Happy Valentine's Day, Sheeza
+          Happy Valentine's Day, Red
         </h1>
         <p className="text-lg md:text-2xl text-muted-foreground font-body max-w-md animate-fade-up" style={{ animationDelay: '0.3s' }}>
-          Celebrating an extraordinary doctor of nutrition 🌹
+          To a self assumed artit with confused fashion sense who's stuck in law school
         </p>
         <div className="mt-10 animate-fade-up" style={{ animationDelay: '0.6s' }}>
           <a
@@ -38,7 +38,7 @@ const Index = () => {
       {/* Footer */}
       <footer className="relative z-10 py-10 text-center">
         <p className="text-muted-foreground font-body text-sm">
-          Made with all my ❤️ just for you
+          Made with all my Heart 
         </p>
         <p className="text-3xl mt-2 animate-pulse-love">💕</p>
       </footer>

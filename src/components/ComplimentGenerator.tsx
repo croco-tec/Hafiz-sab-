@@ -1,13 +1,13 @@
 import { useState } from "react";
 
 const compliments = [
-  "You make the world a better place just by being in it 🌍",
-  "Your smile has the power to brighten anyone's day 😊",
-  "Thank you for existing — it matters more than you know ✨",
-  "You carry grace in everything you do 🌸",
-  "The world needs more people like you 💫",
-  "Your dedication to helping others is truly inspiring 🌿",
-  "You're like a warm cup of coffee — sweet, comforting, and the best part of any day ☕",
+  "You make the world a better place just by being in it ",
+  "You've got that smile that ruins my composure  ",
+  "Thank you for existing ",
+  "You are my favourite distraction ",
+  "i didn't believe in WOW until  you ",
+  "YoU are my favourite notification",
+  "if confidence had a face it would look like you ",
 ];
 
 const ComplimentGenerator = () => {
@@ -27,10 +27,10 @@ const ComplimentGenerator = () => {
     <section className="py-20 px-4 relative z-10">
       <div className="max-w-xl mx-auto text-center">
         <h2 className="text-3xl md:text-5xl font-romantic italic text-primary mb-4">
-          A Kind Word for Sheeza
+          A Kind Word for Red
         </h2>
         <p className="text-muted-foreground mb-8 font-body">
-          Because you deserve to hear nice things ✨
+          you make living worth 
         </p>
 
         <button
