@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lato:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 50% 97%;
+    --foreground: 350 30% 20%;
+
+    --card: 30 40% 95%;
+    --card-foreground: 350 30% 20%;
+
+    --popover: 30 50% 97%;
+    --popover-foreground: 350 30% 20%;
+
+    --primary: 350 70% 55%;
+    --primary-foreground: 30 50% 97%;
+
+    --secondary: 350 40% 90%;
+    --secondary-foreground: 350 30% 25%;
+
+    --muted: 30 30% 92%;
+    --muted-foreground: 350 15% 50%;
+
+    --accent: 20 80% 60%;
+    --accent-foreground: 30 50% 97%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 350 30% 88%;
+    --input: 350 30% 88%;
+    --ring: 350 70% 55%;
+
+    --radius: 0.75rem;
+
+    --rose-soft: 350 60% 75%;
+    --rose-deep: 350 80% 45%;
+    --cream: 30 50% 97%;
+    --blush: 350 50% 92%;
+  }
+
+  .dark {
+    --background: 350 30% 10%;
+    --foreground: 30 40% 92%;
+    --primary: 350 70% 60%;
+    --primary-foreground: 350 30% 10%;
+    --card: 350 25% 14%;
+    --card-foreground: 30 40% 92%;
+    --secondary: 350 30% 18%;
+    --secondary-foreground: 30 40% 92%;
+    --muted: 350 20% 18%;
+    --muted-foreground: 350 20% 60%;
+    --accent: 20 70% 55%;
+    --accent-foreground: 30 50% 97%;
+    --border: 350 20% 20%;
+    --input: 350 20% 20%;
+    --ring: 350 70% 60%;
+    --rose-soft: 350 50% 50%;
+    --rose-deep: 350 70% 40%;
+    --cream: 350 30% 10%;
+    --blush: 350 30% 15%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .font-romantic {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-body {
+    font-family: 'Lato', sans-serif;
+  }
+}
+
+@layer utilities {
+  @keyframes float-heart {
+    0% { transform: translateY(100vh) scale(0) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 0.8; }
+    100% { transform: translateY(-10vh) scale(1) rotate(45deg); opacity: 0; }
+  }
+
+  @keyframes pulse-love {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+  }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-5deg); }
+    75% { transform: rotate(5deg); }
+  }
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0); }
+    50% { opacity: 1; transform: scale(1); }
+  }
+
+  .animate-float-heart {
+    animation: float-heart linear infinite;
+  }
+  .animate-pulse-love {
+    animation: pulse-love 1.5s ease-in-out infinite;
+  }
+  .animate-wiggle {
+    animation: wiggle 0.5s ease-in-out;
+  }
+  .animate-fade-up {
+    animation: fade-up 0.8s ease-out forwards;
+  }
+  .animate-sparkle {
+    animation: sparkle 1.5s ease-in-out infinite;
+  }
+}
